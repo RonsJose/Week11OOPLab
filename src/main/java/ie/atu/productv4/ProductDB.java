@@ -61,6 +61,15 @@ public class ProductDB {
             myMusic.setArtist("Pink Floyd");
             myMusic.setLabel("Columbia group");
         }
+        else if (productCode.equalsIgnoreCase("kdl43")) {
+            myProduct = new TeleVision();
+            TeleVision myTV = (TeleVision) myProduct;
+            myTV.setCode(productCode);
+            myTV.setDescription("SONY BRAVIA SMART TV KDL43WF663");
+            myTV.setPrice(819.00);
+            myTV.setProducer("Sony");
+            myTV.setScreensize("55\"");
+        }
 
         return myProduct;
     }

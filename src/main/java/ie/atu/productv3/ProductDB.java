@@ -11,8 +11,8 @@ public class ProductDB {
         Product myProduct = null;
 
         if (productCode.equalsIgnoreCase("java")) {
-            myProduct = new Book();
-            Book myBook = (Book) myProduct;
+            myProduct = new Book();//Create a new instance
+            Book myBook = (Book) myProduct; //Cast product object to book object
             myBook.setCode(productCode);
             myBook.setDescription("ATU Java Programming");
             myBook.setPrice(57.50);
@@ -32,8 +32,8 @@ public class ProductDB {
             myBook.setPrice(54.50);
             myBook.setAuthor("Jim Lennon");
         }else if (productCode.equalsIgnoreCase("studios")) {
-            myProduct = new Software();
-            Software mySoftware = (Software) myProduct;
+            myProduct = new Software(); //Create a new instance
+            Software mySoftware = (Software) myProduct;//Cast product object to software object
             mySoftware.setCode(productCode);
             mySoftware.setDescription("Visual Studios");
             mySoftware.setPrice(57.50);

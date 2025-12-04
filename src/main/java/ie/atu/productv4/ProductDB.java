@@ -11,8 +11,8 @@ public class ProductDB {
         Product myProduct = null;
 
         if (productCode.equalsIgnoreCase("java")) {
-            myProduct = new Book();
-            Book myBook = (Book) myProduct;
+            myProduct = new Book(); // New instance
+            Book myBook = (Book) myProduct; // Casting book object with product object
             myBook.setCode(productCode);
             myBook.setDescription("ATU Java Programming");
             myBook.setPrice(57.50);
@@ -32,8 +32,8 @@ public class ProductDB {
             myBook.setPrice(54.50);
             myBook.setAuthor("Jim Lennon");
         }else if (productCode.equalsIgnoreCase("studios")) {
-            myProduct = new Software();
-            Software mySoftware = (Software) myProduct;
+            myProduct = new Software(); //New instance
+            Software mySoftware = (Software) myProduct; // Casting product object onto software object
             mySoftware.setCode(productCode);
             mySoftware.setDescription("Visual Studios");
             mySoftware.setPrice(57.50);
@@ -53,8 +53,8 @@ public class ProductDB {
             mySoftware.setPrice(54.50);
             mySoftware.setVersion("Oracle 3.0");
         } else if (productCode.equalsIgnoreCase("pink")) {
-            myProduct = new Music();
-            Music myMusic = (Music) myProduct;
+            myProduct = new Music(); //creating a new instance
+            Music myMusic = (Music) myProduct; // Casting product object onto music object
             myMusic.setCode(productCode);
             myMusic.setDescription("Wish you were here");
             myMusic.setPrice(8.00);
@@ -62,8 +62,8 @@ public class ProductDB {
             myMusic.setLabel("Columbia group");
         }
         else if (productCode.equalsIgnoreCase("kdl43")) {
-            myProduct = new TeleVision();
-            TeleVision myTV = (TeleVision) myProduct;
+            myProduct = new TeleVision(); // Creating a new instance
+            TeleVision myTV = (TeleVision) myProduct; // Casting product object onto tv object
             myTV.setCode(productCode);
             myTV.setDescription("SONY BRAVIA SMART TV KDL43WF663");
             myTV.setPrice(819.00);

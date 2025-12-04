@@ -16,7 +16,7 @@ public class ProductApp {
             System.out.print("Enter product code: ");
             String productCode = sc.nextLine();  // read the product code
 
-            Product p = ProductDB.getProduct(productCode);
+            Product p = ProductDB.getProduct(productCode); //get the product object
 
             System.out.println();
             if (p != null) {
